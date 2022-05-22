@@ -122,7 +122,7 @@ int main()
 ## 多态性
 
 ### main.cpp
-```
+```C++
 #include "Trapzint.h"
 #include <iostream>
 #include <iomanip>
@@ -134,11 +134,10 @@ int main()
 	cout<<"TRAPZ INT:"<<setprecision(7)<<trapz(0,2,1e-7)<<endl;
 	return 0;
 }
-
 ```
 
 ### Trapzint.cpp
-```
+```C++
 #include "Trapzint.h"
 #include <camth>
 double MyFunction::operator ()(double x)const {
@@ -169,11 +168,10 @@ double Trapz::operator (){double a,double b,double eps}const{
 	}while(!done);
 	return t2n;
 }
-
 ```
 
 ###  Trapzint.h
-```
+```C++
 class Function{
 public:
 	virtual double operator ()(double x)const = 0;
